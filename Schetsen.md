@@ -7,3 +7,5 @@ Schets 5 visuele hierarchie https://cdn.discordapp.com/attachments/1067793374628
 Schets 6 visuele hierarchie https://cdn.discordapp.com/attachments/1067793374628806660/1149615303626592266/IMG_4670.jpg
 
 
+
+
